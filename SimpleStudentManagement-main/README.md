@@ -72,3 +72,7 @@ mvn javafx:run
 - `src/main/java/studentrecords/Controller.java` contains the CRUD logic.
 - `src/main/java/studentrecords/DBConnection.java` reads database settings and opens JDBC connections.
 - `src/main/resources/studentrecords/main.fxml` contains the simple GUI layout.
+
+## Database Output 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0989d465-6a88-4e7e-b1b0-8a202d9fafd6" />
+
